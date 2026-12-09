@@ -1,0 +1,1 @@
+UPDATE produk SET stok = 20 WHERE nama = 'Teh Tarik';

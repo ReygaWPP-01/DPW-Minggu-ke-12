@@ -1,0 +1,5 @@
+SELECT * FROM produk
+SELECT nama, harga FROM produk
+SELECT * FROM produk WHERE kategori ='Kopi Susu'
+SELECT * FROM produk ORDER BY harga ASC
+SELECT * FROM produk ORDER BY harga DESC

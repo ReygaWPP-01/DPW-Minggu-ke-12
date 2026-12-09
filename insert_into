@@ -1,0 +1,2 @@
+INSERT INTO produk (nama, kategori, harga, stok, deskripsi, gambar)
+VALUES ('Teh Tarik', 'Non-Kopi', 16000, 10, 'Teh susu ala Malaysia, dibuat dengan teknik tarik.', 'assets/img/teh-tarik.svg');
